@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Laboratorio ICARUS para aprender HTML desde cero">
+
+    <title>ICARUS · Front Lab</title>
+
+    <!-- Enlace a CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <!-- =====================
+         HEADER
+         ===================== -->
+    <header>
+        <h1>ICARUS FRONT LAB</h1>
+        <nav>
+            <ul>
+                <li><a href="#estructura">Estructura</a></li>
+                <li><a href="#texto">Texto</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#forms">Forms</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- =====================
+         CONTENIDO PRINCIPAL
+         ===================== -->
+    <main>
+
+        <!-- ===== SECCIÓN ESTRUCTURA ===== -->
+        <section id="estructura">
+            <h2>Estructura HTML</h2>
+
+            <p>
+                HTML no es diseño. Es <strong>estructura semántica</strong>.
+                El navegador y los motores entienden el contenido por estas etiquetas.
+            </p>
+
+            <article>
+                <h3>Bloques principales</h3>
+                <ul>
+                    <li><code>&lt;header&gt;</code> → encabezado</li>
+                    <li><code>&lt;main&gt;</code> → contenido único</li>
+                    <li><code>&lt;section&gt;</code> → agrupación lógica</li>
+                    <li><code>&lt;article&gt;</code> → unidad independiente</li>
+                    <li><code>&lt;footer&gt;</code> → cierre</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- ===== SECCIÓN TEXTO ===== -->
+        <section id="texto">
+            <h2>Texto y semántica</h2>
+
+            <p>Texto normal con <strong>fuerza</strong> y <em>énfasis</em>.</p>
+
+            <blockquote>
+                HTML describe qué es el contenido, no cómo se ve.
+            </blockquote>
+
+            <p>
+                <abbr title="HyperText Markup Language">HTML</abbr>
+                usa etiquetas para definir significado.
+            </p>
+        </section>
+
+        <!-- ===== SECCIÓN MEDIA ===== -->
+        <section id="media">
+            <h2>Imágenes y media</h2>
+
+                <img src="../assets/img/imagen-ejemplo.jpg" alt="Imagen de ejemplo" height="200" width="300">
+
+            <p>
+                <code>alt</code> no es opcional. Es accesibilidad y SEO.
+            </p>
+        </section>
+
+        <!-- ===== SECCIÓN FORMULARIOS ===== -->
+        <section id="forms">
+            <h2>Formularios</h2>
+
+            <form>
+                <label>
+                    Nombre:
+                    <input type="text" placeholder="Escribí tu nombre">
+                </label>
+
+                <label>
+                    Email:
+                    <input type="email" placeholder="mail@ejemplo.com">
+                </label>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- =====================
+         FOOTER
+         ===================== -->
+    <footer>
+        <p>ICARUS · HTML base · 2026</p>
+    </footer>
+
+</body>
+</html>
